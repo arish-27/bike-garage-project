@@ -446,6 +446,15 @@
 
     const totalTabs = Math.max(1, CFG.services.length - 1);
     const getAngle = (i) => -78 + (i / totalTabs) * 156;
+    const pillOffsets7 = [
+      { tx: -295, ty: -52 },
+      { tx: -268, ty: -155 },
+      { tx: -175, ty: -226 },
+      { tx: 0, ty: -268 },
+      { tx: 175, ty: -226 },
+      { tx: 268, ty: -155 },
+      { tx: 295, ty: -52 }
+    ];
 
     tabsEl.innerHTML = CFG.services
       .map((cat, idx) => {
@@ -453,9 +462,9 @@
         const active = cat.id === activeServiceTab;
         const angle = getAngle(idx);
         const rad = (angle - 90) * (Math.PI / 180);
-        const r = 278;
-        const tx = Math.round(Math.cos(rad) * r);
-        const ty = Math.round(Math.sin(rad) * r);
+        const preset = CFG.services.length === 7 ? pillOffsets7[idx] : null;
+        const tx = preset ? preset.tx : Math.round(Math.cos(rad) * 305);
+        const ty = preset ? preset.ty : Math.round(Math.sin(rad) * 260);
         const posStyle = window.innerWidth >= 820
           ? `style="transform: translate(calc(-50% + ${tx}px), calc(-50% + ${ty}px));"`
           : "";

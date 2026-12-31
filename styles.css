@@ -1278,6 +1278,12 @@ h1, h2, h3, h4 {
   transition: all 0.22s ease;
 }
 
+html[lang="ta"] .service-tab-btn {
+  font-size: 0.72rem;
+  letter-spacing: 0.01em;
+  padding: 0.36rem 0.68rem;
+}
+
 .service-tab-btn:hover {
   border-color: var(--orange);
   color: var(--orange-dark);
