@@ -227,17 +227,7 @@ h1, h2, h3, h4 {
 }
 
 .hazard-divider {
-  height: 12px;
-  width: 100%;
-  background: repeating-linear-gradient(
-    -45deg,
-    var(--orange),
-    var(--orange) 14px,
-    var(--charcoal) 14px,
-    var(--charcoal) 28px
-  );
-  border-top: 1px solid #000;
-  border-bottom: 1px solid #000;
+  display: none;
 }
 
 .metal-bg {
