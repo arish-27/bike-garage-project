@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 44" role="img" aria-label="Pulsar">
+  <polygon points="16,10 26,22 16,34 10,22" fill="#0f172a"/>
+  <polygon points="22,13 30,22 22,31 18,22" fill="#dc2626"/>
+  <text x="38" y="28" fill="#0f172a" font-family="Oswald, sans-serif" font-size="18" font-weight="700" font-style="italic" letter-spacing="1.2">PULSAR</text>
+</svg>

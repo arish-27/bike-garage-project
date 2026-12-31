@@ -1,0 +1,5 @@
+# Exclude raw unoptimized source files (compressed .webp & assets/*.mp4 are tracked)
+bike-images/*.png
+bike-video/
+Thumbs.db
+.DS_Store

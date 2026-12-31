@@ -1,0 +1,39 @@
+SENTHIL AUTO WORKS — IMAGE CREDITS
+All images sourced from Wikimedia Commons under free licences, downloaded locally and compressed to WebP.
+========================================================================
+
+File: assets/images/royal-enfield.webp
+Bike: Royal Enfield (Classic 350)
+Source: https://commons.wikimedia.org/wiki/File:Royal_Enfield_Classic_350.jpg
+Author: Tirthrajnbarot
+Licence: CC BY-SA 3.0
+
+File: assets/images/yamaha-rx100.webp
+Bike: Yamaha RX100
+Source: https://commons.wikimedia.org/wiki/File:2strokemaniac.jpg
+Author: Yadusneha
+Licence: CC0 1.0 (Public Domain)
+
+File: assets/images/yamaha-r15.webp
+Bike: Yamaha R15 (YZF-R15 V3.0)
+Source: https://commons.wikimedia.org/wiki/File:Yamaha_R15_V3.0.jpg
+Author: Akshayanil919
+Licence: CC BY-SA 4.0
+
+File: assets/images/ktm-duke.webp
+Bike: KTM Duke (390 Duke)
+Source: https://commons.wikimedia.org/wiki/File:Moscow,_KTM_Duke_390_motorcycle_September_2024_04.jpg
+Author: Retired electrician
+Licence: CC0 1.0 (Public Domain)
+
+File: assets/images/ktm-rc.webp
+Bike: KTM RC (RC 390)
+Source: https://commons.wikimedia.org/wiki/File:2015_KTM_RC390_right.JPG
+Author: Dennis Bratland
+Licence: CC BY-SA 4.0
+
+File: assets/images/hero-splendor.webp
+Bike: Hero Honda Splendor
+Source: https://commons.wikimedia.org/wiki/File:Hero_Honda_Splendor_2007.jpg
+Author: Larry Tomlinson
+Licence: CC BY 2.0

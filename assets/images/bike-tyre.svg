@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Motorcycle Tyre">
+  <defs>
+    <radialGradient id="rubberGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="68%" stop-color="#1a1d20"/>
+      <stop offset="82%" stop-color="#2b2f33"/>
+      <stop offset="94%" stop-color="#141618"/>
+      <stop offset="100%" stop-color="#0b0c0e"/>
+    </radialGradient>
+  </defs>
+  <!-- Outer rubber tyre -->
+  <circle cx="120" cy="120" r="114" fill="url(#rubberGrad)"/>
+  <!-- Outer tread blocks around circumference -->
+  <circle cx="120" cy="120" r="110" fill="none" stroke="#0d0e10" stroke-width="8" stroke-dasharray="10 6"/>
+  <circle cx="120" cy="120" r="100" fill="none" stroke="#373c42" stroke-width="2" stroke-dasharray="14 8"/>
+  <!-- Sidewall rib -->
+  <circle cx="120" cy="120" r="89" fill="none" stroke="#222629" stroke-width="3"/>
+  <!-- Metallic rim lip -->
+  <circle cx="120" cy="120" r="83" fill="#063737" stroke="#A25524" stroke-width="4"/>
+  <!-- Inner clean hub for step content -->
+  <circle cx="120" cy="120" r="78" fill="#063737"/>
+</svg>
