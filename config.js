@@ -88,6 +88,7 @@ window.SAW_CONFIG = {
       items: [
         { nameEn: "Engine Tuning", nameTa: "இன்ஜின் டியூனிங்", noteEn: "Idle, AFR & throttle response setup", price: "Estimate on inspection" },
         { nameEn: "Overhaul", nameTa: "இன்ஜின் ஓவர்ஹால்", noteEn: "Full top & bottom-end rebuild", price: "Estimate on inspection" },
+        { nameEn: "Engine Reboring", nameTa: "இன்ஜின் ரீபோரிங்", noteEn: "Cylinder boring, honing & oversize piston fitment", price: "Estimate on inspection" },
         { nameEn: "Piston and Rings", nameTa: "பிஸ்டன் & ரிங்ஸ்", noteEn: "Bore check, piston & ring replacement", price: "Estimate on inspection" },
         { nameEn: "Valve Setting", nameTa: "வால்வ் செட்டிங்", noteEn: "Tappet clearance adjustment", price: "Estimate on inspection" },
         { nameEn: "Timing Chain", nameTa: "டைமிங் செயின்", noteEn: "Chain, tensioner & guide replacement", price: "Estimate on inspection" },
@@ -196,7 +197,8 @@ window.SAW_CONFIG = {
       { en: "Tyre pressure", ta: "டயர் காற்றழுத்தம்" },
       { en: "Bolt tightening", ta: "போல்ட் & நட் டைட்டனிங்" },
       { en: "Water wash", ta: "வாட்டர் வாஷ்" },
-      { en: "Test ride", ta: "டெஸ்ட் ரைடு" }
+      { en: "Test ride", ta: "டெஸ்ட் ரைடு" },
+      { en: "Engine reboring (on inspection)", ta: "இன்ஜின் ரீபோரிங் (சோதனைப்படி)" }
     ]
   },
 

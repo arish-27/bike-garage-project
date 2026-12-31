@@ -10,14 +10,14 @@
   <meta property="og:title" content="Senthil Auto Works — Multi-Brand Two-Wheeler Garage">
   <meta property="og:description" content="Honest diagnostics, clear estimates, and quality two-wheeler service for Royal Enfield, RX100, R15, KTM, Splendor, and all daily riders.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#063737">
+  <meta name="theme-color" content="#2B124C">
 
   <!-- Fonts: Oswald & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=44">
+  <link rel="stylesheet" href="styles.css?v=56">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to content</a>
@@ -38,8 +38,8 @@
           <line x1="195" y1="115" x2="185" y2="115" />
         </g>
         <g class="speedo-needle-group">
-          <line x1="110" y1="115" x2="45" y2="115" stroke="#A25524" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="110" cy="115" r="8" fill="#E8C9CF" stroke="#063737" stroke-width="3"/>
+          <line x1="110" y1="115" x2="45" y2="115" stroke="#854F6C" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="110" cy="115" r="8" fill="#DFB6B2" stroke="#2B124C" stroke-width="3"/>
         </g>
       </svg>
       <div class="speedo-brand">SENTHIL AUTO WORKS</div>
@@ -56,7 +56,7 @@
             <!-- Crossed Spanner -->
             <path d="M9 27L21 15a5 5 0 0 1 6.5-6.5l-3 3 2.5 2.5 3-3A5 5 0 0 1 23.5 17.5L11.5 29.5a1.8 1.8 0 0 1-2.5-2.5z" fill="rgba(255,255,255,0.16)"/>
             <!-- Crossed Screwdriver -->
-            <path d="M27 27L16 16M13 13L9 9l-2 2 4 4M24.5 24.5l3 3a1.5 1.5 0 0 1-2.1 2.1l-3-3" stroke="#E8C9CF"/>
+            <path d="M27 27L16 16M13 13L9 9l-2 2 4 4M24.5 24.5l3 3a1.5 1.5 0 0 1-2.1 2.1l-3-3" stroke="#DFB6B2"/>
           </svg>
         </span>
         <span class="brand-text">
@@ -94,7 +94,7 @@
             <span class="lang-opt" data-lang="ta">தமிழ்</span>
           </button>
 
-          <a href="#booking" class="btn btn-primary btn-sm" data-i18n="navBook">Book Service</a>
+          <a href="booking.html" class="btn btn-primary btn-sm" data-i18n="navBook">Book Service</a>
         </div>
       </nav>
     </div>
@@ -124,7 +124,7 @@
           <h1 class="hero-title" id="hero-title">Quality work, every bike</h1>
           <p class="hero-subtitle" id="hero-subtitle">Honest diagnostics, proper tools, and clean workmanship.</p>
           <div class="hero-actions">
-            <a href="#booking" class="btn btn-primary" data-i18n="heroBookBtn">Book Service</a>
+            <a href="booking.html" class="btn btn-primary" data-i18n="heroBookBtn">Book Service</a>
             <a href="#services" class="btn btn-outline" data-i18n="heroServicesBtn">View Services</a>
           </div>
         </div>
@@ -189,25 +189,31 @@
       </div>
     </section>
 
-    <!-- 2. SERVICES SECTION (Tabs + Job-Card Boxes) -->
+    <!-- 2. SERVICES SECTION (Speedometer Dial + Left/Right Workshop Photos) -->
     <section id="services" class="section section-dark metal-bg">
-      <div class="container">
-        <div class="section-header">
+      <div class="container services-wide-container">
+        <div class="section-header" style="margin: 0 auto 2.5rem; text-align: center;">
           <h2 class="section-title" data-i18n="servicesTitle">Complete Two-Wheeler Care</h2>
           <p class="section-desc" data-i18n="servicesDesc">Select a bay category to view our repair and maintenance jobs.</p>
         </div>
 
-        <div class="speedo-cluster-bezel">
+        <div class="services-showcase-layout">
+          <aside class="service-side-photo" aria-label="Engine &amp; Carburettor Tuning">
+            <img src="assets/images/service-side-left.webp" alt="Mechanic tuning a motorcycle engine and carburettor" loading="lazy">
+            <span class="side-photo-tag" data-i18n="sideTagLeft">ENGINE &amp; 2T TUNING</span>
+          </aside>
+
+          <div class="speedo-cluster-bezel">
           <div class="speedo-dial-face">
             <!-- Semicircle Speedometer Dial with Needle Pointing to Active Tab -->
             <div class="speedo-gauge-stage" id="speedo-gauge-stage">
               <svg class="svc-speedo-svg" viewBox="0 0 760 330" aria-hidden="true">
                 <path class="svc-arc-bg" d="M 180 295 A 200 200 0 0 1 580 295" fill="none" stroke="#d5cfc5" stroke-width="10" stroke-linecap="round"/>
-                <path id="svc-arc-active" class="svc-arc-active" d="M 180 295 A 200 200 0 0 1 580 295" fill="none" stroke="#A25524" stroke-width="10" stroke-linecap="round"/>
+                <path id="svc-arc-active" class="svc-arc-active" d="M 180 295 A 200 200 0 0 1 580 295" fill="none" stroke="#854F6C" stroke-width="10" stroke-linecap="round"/>
                 <g id="service-speedo-needle" class="svc-speedo-needle">
                   <line x1="380" y1="295" x2="380" y2="112" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
                   <polygon points="380,98 373,116 387,116" fill="#111111"/>
-                  <circle cx="380" cy="295" r="12" fill="#111111" stroke="#A25524" stroke-width="3"/>
+                  <circle cx="380" cy="295" r="12" fill="#111111" stroke="#854F6C" stroke-width="3"/>
                 </g>
               </svg>
 
@@ -222,6 +228,12 @@
               <!-- Populated by app.js -->
             </div>
           </div>
+        </div>
+
+          <aside class="service-side-photo" aria-label="Suspension, Brakes &amp; Electrical">
+            <img src="assets/images/service-side-right.webp" alt="Motorcycle front suspension, disc brake, and electrical inspection" loading="lazy">
+            <span class="side-photo-tag" data-i18n="sideTagRight">FORK, BRAKES &amp; WIRING</span>
+          </aside>
         </div>
       </div>
     </section>
@@ -239,7 +251,7 @@
             <div class="package-left-col">
               <h2 id="pkg-title" class="pkg-video-title">Full Service Package - Rs. 2,000</h2>
               <p class="pkg-video-note" id="pkg-note">Spare parts and consumables extra</p>
-              <a href="#booking" class="btn btn-primary" data-book-service="Full Service Package (Rs. 2,000)" data-i18n="pkgBookBtn">Book Full Service</a>
+              <a href="booking.html?service=Full+Service+Package+(Rs.+2%2C000)" class="btn btn-primary" data-book-service="Full Service Package (Rs. 2,000)" data-i18n="pkgBookBtn">Book Full Service</a>
 
               <ul class="pkg-sync-checklist" id="pkg-checklist" aria-label="11-Point Full Service Checklist">
                 <!-- Populated & synced to video time by app.js -->
@@ -352,111 +364,6 @@
       </div>
       <div class="hazard-divider" aria-hidden="true"></div>
     </section>
-
-    <!-- 12. BOOKING FORM -->
-    <section id="booking" class="section section-steel">
-      <div class="container">
-        <div class="booking-wrapper">
-          <div class="booking-intro">
-            <h2 class="section-title" data-i18n="bookTitle">Book Your Bike Service</h2>
-            <p data-i18n="bookDesc">Fill in your bike details below. Submitting validates your entry and opens WhatsApp with a pre-filled job card message for quick confirmation.</p>
-            <div class="booking-highlights">
-              <div class="bh-item">
-                <strong data-i18n="bh1Title">Full Service Package</strong>
-                <span>Rs. 2,000 + parts</span>
-              </div>
-              <div class="bh-item">
-                <strong data-i18n="bh2Title">Pickup Available</strong>
-                <span data-i18n="bh2Sub">Select pickup in the form if needed</span>
-              </div>
-            </div>
-          </div>
-
-          <form id="booking-form" class="booking-form" novalidate>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="bf-name" data-i18n="lblName">Your Name *</label>
-                <input type="text" id="bf-name" name="name" required placeholder="e.g. Karthik R">
-                <span class="field-error" id="err-name"></span>
-              </div>
-              <div class="form-group">
-                <label for="bf-phone" data-i18n="lblPhone">Phone / WhatsApp Number *</label>
-                <input type="tel" id="bf-phone" name="phone" required placeholder="e.g. 9876543210">
-                <span class="field-error" id="err-phone"></span>
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="bf-bike" data-i18n="lblBike">Bike Model *</label>
-                <input type="text" id="bf-bike" name="bike" required placeholder="e.g. Royal Enfield Classic 350">
-                <span class="field-error" id="err-bike"></span>
-              </div>
-              <div class="form-group">
-                <label for="bf-reg" data-i18n="lblReg">Registration Number *</label>
-                <input type="text" id="bf-reg" name="reg" required placeholder="e.g. TN 01 AB 1234">
-                <span class="field-error" id="err-reg"></span>
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="bf-service" data-i18n="lblService">Service Needed *</label>
-                <select id="bf-service" name="service" required>
-                  <option value="">-- Select Service --</option>
-                  <option value="Full Service Package (Rs. 2,000)">Full Service Package (Rs. 2,000)</option>
-                  <option value="Two-stroke engine work">Two-stroke engine work</option>
-                  <option value="Two-stroke restoration">Two-stroke restoration</option>
-                  <option value="General Maintenance / Oil Change">General Maintenance / Oil Change</option>
-                  <option value="Engine Repair / Tuning / Overhaul">Engine Repair / Tuning / Overhaul</option>
-                  <option value="Clutch / Gearbox / Chain Sprocket">Clutch / Gearbox / Chain Sprocket</option>
-                  <option value="Brakes / Wheels / Puncture">Brakes / Wheels / Puncture</option>
-                  <option value="Suspension / Fork Seal">Suspension / Fork Seal</option>
-                  <option value="Electrical / Battery / Wiring">Electrical / Battery / Wiring</option>
-                  <option value="Body / Painting / Restoration">Body / Painting / Restoration</option>
-                </select>
-                <span class="field-error" id="err-service"></span>
-              </div>
-              <div class="form-group">
-                <label for="bf-pickup" data-i18n="lblPickup">Pickup Needed?</label>
-                <select id="bf-pickup" name="pickup">
-                  <option value="No, I will drop the bike">No, I will drop the bike</option>
-                  <option value="Yes, pickup needed">Yes, pickup needed</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="bf-date" data-i18n="lblDate">Preferred Date *</label>
-                <input type="date" id="bf-date" name="date" required>
-                <span class="field-error" id="err-date"></span>
-              </div>
-              <div class="form-group">
-                <label for="bf-time" data-i18n="lblTime">Preferred Time *</label>
-                <select id="bf-time" name="time" required>
-                  <option value="">-- Select Slot --</option>
-                  <option value="09:00 AM - 11:00 AM">09:00 AM - 11:00 AM</option>
-                  <option value="11:00 AM - 01:00 PM">11:00 AM - 01:00 PM</option>
-                  <option value="02:00 PM - 04:00 PM">02:00 PM - 04:00 PM</option>
-                  <option value="04:00 PM - 06:30 PM">04:00 PM - 06:30 PM</option>
-                </select>
-                <span class="field-error" id="err-time"></span>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="bf-problem" data-i18n="lblProblem">Problem Description</label>
-              <textarea id="bf-problem" name="problem" rows="3" placeholder="Describe any noise, starting trouble, brake issue, or custom request..."></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary btn-block" data-i18n="btnSubmitBooking">
-              Send Booking via WhatsApp
-            </button>
-          </form>
-        </div>
-      </div>
-    </section>
   </main>
 
   <!-- 13. CONTACT & FOOTER -->
@@ -469,7 +376,7 @@
             <span class="brand-badge" aria-hidden="true">
               <svg viewBox="0 0 36 36" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M9 27L21 15a5 5 0 0 1 6.5-6.5l-3 3 2.5 2.5 3-3A5 5 0 0 1 23.5 17.5L11.5 29.5a1.8 1.8 0 0 1-2.5-2.5z" fill="rgba(255,255,255,0.16)"/>
-                <path d="M27 27L16 16M13 13L9 9l-2 2 4 4M24.5 24.5l3 3a1.5 1.5 0 0 1-2.1 2.1l-3-3" stroke="#E8C9CF"/>
+                <path d="M27 27L16 16M13 13L9 9l-2 2 4 4M24.5 24.5l3 3a1.5 1.5 0 0 1-2.1 2.1l-3-3" stroke="#DFB6B2"/>
               </svg>
             </span>
             <div>
@@ -510,13 +417,13 @@
             <a href="#services" data-i18n="navServices">Services</a>
             <a href="#packages" data-i18n="navPackages">Packages</a>
             <a href="#bikes" data-i18n="navBikes">Bikes</a>
-            <a href="#booking" data-i18n="navBook">Book Service</a>
+            <a href="booking.html" data-i18n="navBook">Book Service</a>
           </div>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; <span id="current-year"></span> <span id="footer-copy-name">Senthil Auto Works</span>. All rights reserved.</p>
+        <p>&copy; <span id="current-year"></span> <span id="footer-copy-name" data-i18n="brandName">Senthil Auto Works</span>. <span data-i18n="footerRights">All rights reserved.</span></p>
         <p class="footer-note" data-i18n="heroTagline">Two-Stroke Specialist</p>
       </div>
     </div>
@@ -549,7 +456,7 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
 
-  <script src="config.js?v=14"></script>
-  <script src="app.js?v=33"></script>
+  <script src="config.js?v=15"></script>
+  <script src="app.js?v=39"></script>
 </body>
 </html>

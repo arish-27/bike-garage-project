@@ -60,6 +60,12 @@
       servicesTag: "02 // WORKSHOP SERVICES",
       servicesTitle: "Complete Two-Wheeler Care",
       servicesDesc: "Select a bay category to view our repair and maintenance jobs.",
+      sideTagLeft: "ENGINE & 2T TUNING",
+      sideTagRight: "FORK, BRAKES & WIRING",
+      backHome: "Back to Workshop",
+      mapPrompt: "Find our service bay on Google Maps",
+      mapBtn: "Open in Google Maps",
+      footerRights: "All rights reserved.",
       tsTag: "TWO-STROKE SPECIALIST",
       tsTitle: "Two-Stroke Corner",
       tsDesc: "Dedicated mechanical care for Yamaha RX100 and classic two-stroke machines.",
@@ -147,6 +153,12 @@
       servicesTag: "02 // பணிமனை சேவைகள்",
       servicesTitle: "முழுமையான பைக் பராமரிப்பு",
       servicesDesc: "சேவைப் பிரிவைத் தேர்ந்தெடுத்து விவரங்களைப் பார்க்கவும்.",
+      sideTagLeft: "இன்ஜின் & 2T டியூனிங்",
+      sideTagRight: "ஃபோர்க், பிரேக் & வயரிங்",
+      backHome: "பணிமனைக்குத் திரும்புக",
+      mapPrompt: "எங்கள் பணிமனையை Google Maps-இல் காண்க",
+      mapBtn: "Google Maps-இல் திறக்க",
+      footerRights: "அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
       tsTag: "2-ஸ்ட்ரோக் சிறப்பு நிபுணர்",
       tsTitle: "2-ஸ்ட்ரோக் கார்னர்",
       tsDesc: "Yamaha RX100 மற்றும் கிளாசிக் 2-ஸ்ட்ரோக் பைக்குகளுக்கான சிறப்பு மெக்கானிக்கல் பணிகள்.",
@@ -406,16 +418,18 @@
 
     if (prefersReducedMotion) return;
 
-    // Subtle section entrance reveals (no scroll pinning on hero)
+    // Subtle section entrance reveals (guard missing .container)
     gsap.utils.toArray(".section").forEach((sec) => {
-      gsap.from(sec.querySelector(".container"), {
-        y: 22,
+      const target = sec.querySelector(".container");
+      if (!target) return;
+      gsap.from(target, {
+        y: 20,
         opacity: 0,
-        duration: 0.6,
+        duration: 0.55,
         ease: "power2.out",
         scrollTrigger: {
           trigger: sec,
-          start: "top 85%",
+          start: "top 86%",
           once: true
         }
       });
@@ -494,7 +508,7 @@
             return `
               <li class="service-point-item">
                 <span class="service-point-name">${name}</span>
-                <a href="#booking" class="job-book-link" data-book-service="${item.nameEn}">${bookLabel} &rarr;</a>
+                <a href="booking.html?service=${encodeURIComponent(item.nameEn)}" class="job-book-link" data-book-service="${item.nameEn}">${bookLabel} &rarr;</a>
               </li>
             `;
           })
@@ -527,7 +541,7 @@
               <p>${note}</p>
             </div>
             <div class="ts-card-foot">
-              <a href="#booking" class="job-book-link" data-book-service="${item.serviceOption}">${bookLabel} &rarr;</a>
+              <a href="booking.html?service=${encodeURIComponent(item.serviceOption)}" class="job-book-link" data-book-service="${item.serviceOption}">${bookLabel} &rarr;</a>
             </div>
           </article>
         `;
@@ -553,8 +567,8 @@
     }
 
     const animTypes = ["slide-left", "fade-up", "scale-in", "slide-right", "skew-in", "drop-in"];
-    const jawLeftSvg = `<svg class="spanner-jaw spanner-jaw-left" viewBox="0 0 28 46" aria-hidden="true"><path d="M 28 8 L 20 8 C 12 1 2 6 2 16 L 13 18 L 13 28 L 2 30 C 2 40 12 45 20 38 L 28 38 Z" fill="rgba(6, 55, 55, 0.9)" stroke="#E8C9CF" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
-    const jawRightSvg = `<svg class="spanner-jaw spanner-jaw-right" viewBox="0 0 28 46" aria-hidden="true"><path d="M 0 8 L 8 8 C 16 1 26 6 26 16 L 15 18 L 15 28 L 26 30 C 26 40 16 45 8 38 L 0 38 Z" fill="rgba(6, 55, 55, 0.9)" stroke="#E8C9CF" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
+    const jawLeftSvg = `<svg class="spanner-jaw spanner-jaw-left" viewBox="0 0 28 46" aria-hidden="true"><path d="M 28 8 L 20 8 C 12 1 2 6 2 16 L 13 18 L 13 28 L 2 30 C 2 40 12 45 20 38 L 28 38 Z" fill="rgba(43, 18, 76, 0.9)" stroke="#DFB6B2" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
+    const jawRightSvg = `<svg class="spanner-jaw spanner-jaw-right" viewBox="0 0 28 46" aria-hidden="true"><path d="M 0 8 L 8 8 C 16 1 26 6 26 16 L 15 18 L 15 28 L 26 30 C 26 40 16 45 8 38 L 0 38 Z" fill="rgba(43, 18, 76, 0.9)" stroke="#DFB6B2" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
 
     if (listEl) {
       listEl.innerHTML = pkg.checklist
@@ -621,7 +635,7 @@
     const items = [...CFG.brandLogos, ...CFG.brandLogos];
     track.innerHTML = items
       .map((brand) => `
-        <a href="#booking" class="brand-marquee-pill" data-book-bike="${brand.name}" title="${brand.name}">
+        <a href="booking.html?bike=${encodeURIComponent(brand.name)}" class="brand-marquee-pill" data-book-bike="${brand.name}" title="${brand.name}">
           <img src="${brand.logo}" alt="${brand.name} logo" loading="lazy">
         </a>
       `)
@@ -654,10 +668,9 @@
 
   function startBikeAutoSlide() {
     clearInterval(bikeAutoTimer);
-    if (prefersReducedMotion) return;
     bikeAutoTimer = setInterval(() => {
       updateBikeSlider(bikeSlideIndex + 1);
-    }, 4500);
+    }, 3500);
   }
 
   function renderBikes() {
@@ -684,7 +697,7 @@
               <ul class="bike-full-jobs">
                 ${jobs.map((j) => `<li>${j}</li>`).join("")}
               </ul>
-              <a href="#booking" class="btn btn-primary" data-book-bike="${bike.name}">${bookText}</a>
+              <a href="booking.html?bike=${encodeURIComponent(bike.name)}" class="btn btn-primary" data-book-bike="${bike.name}">${bookText}</a>
             </div>
           </div>
         `;
@@ -710,7 +723,6 @@
   function initBikeSliderControls() {
     const prev = document.getElementById("bikes-prev");
     const next = document.getElementById("bikes-next");
-    const stage = document.getElementById("bikes-full-stage");
 
     if (prev) {
       prev.addEventListener("click", () => {
@@ -723,10 +735,6 @@
         updateBikeSlider(bikeSlideIndex + 1);
         startBikeAutoSlide();
       });
-    }
-    if (stage) {
-      stage.addEventListener("mouseenter", () => clearInterval(bikeAutoTimer));
-      stage.addEventListener("mouseleave", startBikeAutoSlide);
     }
   }
 
@@ -847,7 +855,7 @@
           <span>${recLabel}</span>
           <strong>${recService}</strong>
         </div>
-        <a href="#booking" class="btn btn-primary btn-sm" data-book-problem="${title}">${btnLabel}</a>
+        <a href="booking.html?problem=${encodeURIComponent(title)}" class="btn btn-primary btn-sm" data-book-problem="${title}">${btnLabel}</a>
       </div>
     `;
 
@@ -1057,10 +1065,11 @@
         mapBox.innerHTML = `<iframe title="Senthil Auto Works Map" src="${s.address.mapEmbedUrl}" width="100%" height="180" style="border:0;" loading="lazy"></iframe>`;
       } else {
         const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.address.mapQuery)}`;
+        const dict = I18N[currentLang] || I18N.en;
         mapBox.innerHTML = `
           <div class="map-placeholder">
-            <p>Find our service bay on Google Maps</p>
-            <a href="${mapsLink}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Open in Google Maps</a>
+            <p>${dict.mapPrompt}</p>
+            <a href="${mapsLink}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${dict.mapBtn}</a>
           </div>
         `;
       }
@@ -1088,6 +1097,26 @@
     const dateInput = document.getElementById("bf-date");
     if (dateInput) {
       dateInput.min = new Date().toISOString().split("T")[0];
+    }
+
+    // Pre-fill from URL query parameters (?service=...&bike=...)
+    const params = new URLSearchParams(window.location.search);
+    const qService = params.get("service");
+    const qBike = params.get("bike");
+    if (qService) {
+      const svcSelect = document.getElementById("bf-service");
+      if (svcSelect) {
+        const match = Array.from(svcSelect.options).find((o) => o.value.toLowerCase().includes(qService.toLowerCase()));
+        if (match) svcSelect.value = match.value;
+        else {
+          const opt = new Option(qService, qService, true, true);
+          svcSelect.add(opt);
+        }
+      }
+    }
+    if (qBike) {
+      const bikeInput = document.getElementById("bf-bike");
+      if (bikeInput) bikeInput.value = qBike;
     }
 
     // Delegate quick pre-fill links
@@ -1172,6 +1201,9 @@
      ======================================================================== */
   function applyLanguage(lang) {
     currentLang = lang;
+    try {
+      localStorage.setItem("saw_lang", lang);
+    } catch (_) {}
     document.documentElement.lang = lang === "ta" ? "ta" : "en";
 
     const dict = I18N[lang] || I18N.en;
@@ -1252,7 +1284,12 @@
     initServiceVideoSync();
     initBookingForm();
     initNavAndExtras();
-    applyLanguage("en");
+    let savedLang = "en";
+    try {
+      const stored = localStorage.getItem("saw_lang");
+      if (stored === "ta" || stored === "en") savedLang = stored;
+    } catch (_) {}
+    applyLanguage(savedLang);
     initProcessMarquee();
     initScrollAndAnimations();
     hideLoader();
